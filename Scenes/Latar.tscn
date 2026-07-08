@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://k6ux11gk3cgu"]
+
+[ext_resource type="Texture2D" uid="uid://doh6c5cqungr6" path="res://Assets/Background/Layer 0 - Test ParalaxLayer.png" id="1_0nsbt"]
+[ext_resource type="Texture2D" uid="uid://bm5ogqjmiqb4" path="res://Assets/Background/Layer 1 - Test ParalaxLayer .png" id="2_bbw6q"]
+
+[node name="bg" type="ParallaxBackground" unique_id=258175365]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1258241208]
+scale = Vector2(3.0157068, 3)
+texture = ExtResource("1_0nsbt")
+centered = false
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1463816047]
+scroll_scale = Vector2(0.3, 0.3)
+repeat_size = Vector2(1146, 0)
+follow_viewport = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=761653812]
+scale = Vector2(3.0157068, 3)
+texture = ExtResource("2_bbw6q")
+centered = false

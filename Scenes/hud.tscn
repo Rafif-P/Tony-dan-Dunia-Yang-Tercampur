@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dbtvr3nms245q"]
+
+[ext_resource type="FontFile" uid="uid://b4avnyfx3gfqq" path="res://Assets/Font/PixelOperator8-Bold.ttf" id="1_e0onf"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1341427696]
+
+[node name="JarakLabel" type="Label" parent="." unique_id=1127206450]
+offset_right = 92.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("1_e0onf")
+text = "JARAK : "
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1564550607]
+offset_top = 16.0
+offset_right = 108.0
+offset_bottom = 39.0
+theme_override_fonts/font = ExtResource("1_e0onf")
+text = "SKOR   : "
+
+[node name="FinishLabel" type="Label" parent="." unique_id=2097517044]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_e0onf")
+text = "Target :"
+
+[node name="StartLabel" type="Label" parent="." unique_id=904913008]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -11.5
+offset_right = 0.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_e0onf")
+text = "TEKAN W / SPASI UNTUK MULAI"
