@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://civ214wr0bbry" path="res://Scenes/tony.gd" id="1_mcrsh"]
 [ext_resource type="Texture2D" uid="uid://sc8ojk6eoffy" path="res://Assets/Characters/Tony Run small.png" id="2_mcrsh"]
 [ext_resource type="Texture2D" uid="uid://culfijl7l71k2" path="res://Assets/Characters/Tony Jump.png" id="3_ouc54"]
+[ext_resource type="AudioStream" uid="uid://d0uh2yu3papev" path="res://Assets/Sound/JumpSFX2.wav" id="5_ouc54"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nn08x"]
 atlas = ExtResource("1_eynay")
@@ -134,3 +135,7 @@ shape = SubResource("RectangleShape2D_mcrsh")
 [node name="ColRoll" type="CollisionShape2D" parent="." unique_id=1846083301]
 position = Vector2(0, 20)
 shape = SubResource("RectangleShape2D_ouc54")
+
+[node name="LompatSFX" type="AudioStreamPlayer" parent="." unique_id=1131121021]
+stream = ExtResource("5_ouc54")
+volume_db = -20.0

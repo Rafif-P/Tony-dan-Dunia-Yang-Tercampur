@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://by10vq72qb8n6"
+path="res://.godot/imported/Wanderer's Tale.ogg-cbb3fa9bab8b26097916bf8f5885924d.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Sound/Wanderer's Tale.ogg"
+dest_files=["res://.godot/imported/Wanderer's Tale.ogg-cbb3fa9bab8b26097916bf8f5885924d.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

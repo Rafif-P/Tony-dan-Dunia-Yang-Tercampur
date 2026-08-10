@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://ds151xabqn13m"]
 
-[ext_resource type="Texture2D" uid="uid://55siefhris5" path="res://Assets/Platform/Long Ground.png" id="1_688p1"]
+[ext_resource type="Texture2D" uid="uid://d020rmpxmqd4" path="res://Assets/Platform/Long Ground Rev.png" id="1_688p1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oltiy"]
 size = Vector2(2304, 72)
 
-[node name="ground" type="StaticBody2D" unique_id=1170418463]
+[node name="Ground" type="StaticBody2D" unique_id=1170418463]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=648125638]
-position = Vector2(3.8146973e-06, 504)
+position = Vector2(0, 456)
 scale = Vector2(3, 3)
 texture = ExtResource("1_688p1")
 centered = false

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cpxdl88sw27oc"]
+
+[ext_resource type="Texture2D" uid="uid://8dfwrif5dq64" path="res://Assets/Enemy/SlimeO Placeholder.png" id="1_slffb"]
+[ext_resource type="Script" uid="uid://bm28wr66rbt70" path="res://Scenes/slime_o.gd" id="1_we66w"]
+
+[node name="Area2D" type="Area2D" unique_id=692936710]
+script = ExtResource("1_we66w")
+
+[node name="Area2D" type="Sprite2D" parent="." unique_id=161731618]
+scale = Vector2(8, 8)
+texture = ExtResource("1_slffb")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2141780283]
+scale = Vector2(8, 8)
+polygon = PackedVector2Array(5.125, -5.875, 0.6666667, 0.6666667, 5.125, 7, 22, 1.6666667, 22, 0.33333334)

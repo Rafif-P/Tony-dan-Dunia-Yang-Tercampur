@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dcdtr25t4kvny"]
+
+[ext_resource type="Script" uid="uid://cjv1px4pxeyim" path="res://Scenes/level_root.gd" id="1_bbvjg"]
+[ext_resource type="PackedScene" uid="uid://b2ix75cyw0h8g" path="res://Scenes/tony.tscn" id="2_qdxbt"]
+[ext_resource type="PackedScene" uid="uid://k6ux11gk3cgu" path="res://Scenes/Latar.tscn" id="3_h8iv6"]
+[ext_resource type="PackedScene" uid="uid://ds151xabqn13m" path="res://Scenes/Ground.tscn" id="4_3fq54"]
+[ext_resource type="PackedScene" uid="uid://dbtvr3nms245q" path="res://Scenes/HUD.tscn" id="5_dae7s"]
+[ext_resource type="PackedScene" uid="uid://c4e8xm6xfcj55" path="res://Scenes/Gameover.tscn" id="6_3jmda"]
+
+[node name="Level2" type="Node" unique_id=376894308]
+script = ExtResource("1_bbvjg")
+TARGET_JARAK = 40000.0
+level_selanjutnya = "res://Level/LevelSpesial2.tscn"
+buka_level_berapa = 3
+START_SPEED = 12.5
+
+[node name="tony" parent="." unique_id=1763248879 instance=ExtResource("2_qdxbt")]
+z_index = 5
+position = Vector2(120, 512)
+
+[node name="bg" parent="." unique_id=258175365 instance=ExtResource("3_h8iv6")]
+
+[node name="ground" parent="." unique_id=1170418463 instance=ExtResource("4_3fq54")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=198447773]
+position = Vector2(576, 324)
+
+[node name="HUD" parent="." unique_id=1341427696 instance=ExtResource("5_dae7s")]
+
+[node name="GameOver" parent="." unique_id=727498578 instance=ExtResource("6_3jmda")]
+process_mode = 2

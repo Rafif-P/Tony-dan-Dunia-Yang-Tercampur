@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://5qnsm7jb5foy"
+path="res://.godot/imported/Gentle Breeze.ogg-8e1d98b5b53136101605c17d5c4a9b76.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Sound/Gentle Breeze.ogg"
+dest_files=["res://.godot/imported/Gentle Breeze.ogg-8e1d98b5b53136101605c17d5c4a9b76.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

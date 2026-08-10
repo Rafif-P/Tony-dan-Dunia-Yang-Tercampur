@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://b6266uhfccyjr"]
+
+[ext_resource type="Texture2D" uid="uid://dbixsgml4kf52" path="res://Assets/Enemy/Slime Anorganik.png" id="1_qcbgn"]
+[ext_resource type="Texture2D" uid="uid://6kks0tjf4iku" path="res://Assets/Enemy/Slime Anorganik gambar.png" id="2_vmkcg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmkcg"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(0, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gm71c"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(96, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uj3rk"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(192, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41xh4"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(288, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2x8gu"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(384, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ox5o5"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(480, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ruhli"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(576, 0, 96, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bi7iq"]
+atlas = ExtResource("1_qcbgn")
+region = Rect2(672, 0, 96, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iqa1v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmkcg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gm71c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uj3rk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41xh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2x8gu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ox5o5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ruhli")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bi7iq")
+}],
+"loop": true,
+"name": &"slime",
+"speed": 10.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=930576378]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1320584272]
+scale = Vector2(8, 8)
+sprite_frames = SubResource("SpriteFrames_iqa1v")
+animation = &"slime"
+autoplay = "slime"
+frame_progress = 0.40385816
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=89129032]
+visible = false
+scale = Vector2(8, 8)
+texture = ExtResource("2_vmkcg")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=10816940]
+scale = Vector2(8, 8)
+polygon = PackedVector2Array(-11.5, 5.5, -11.5, 8.9, -13.900002, 11.4, -12.700001, 14.5, 6.5, 14.5, 7.9000015, 11.9, 5.5, 8.200001, 5.5, 5.5)

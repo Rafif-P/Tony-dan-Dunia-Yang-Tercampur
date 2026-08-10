@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://trkwh24gb3ba"]
+
+[node name="Perkenalan" type="Control" unique_id=2088024552]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1867416514]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.52, 0.52, 0.52, 1)
+
+[node name="Panel" type="Panel" parent="." unique_id=1043791539]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -450.0
+offset_top = -188.0
+offset_right = 450.0
+offset_bottom = -44.0
+grow_horizontal = 2
+grow_vertical = 0

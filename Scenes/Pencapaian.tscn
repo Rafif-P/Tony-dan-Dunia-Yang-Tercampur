@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://cueb55d3pn83f"]
+
+[ext_resource type="Script" uid="uid://blpqf25rksros" path="res://Scenes/pencapaian.gd" id="1_5qv0a"]
+[ext_resource type="FontFile" uid="uid://b4avnyfx3gfqq" path="res://Assets/Font/PixelOperator8-Bold.ttf" id="1_hjm18"]
+[ext_resource type="FontFile" uid="uid://dujpoxmtro4rr" path="res://Assets/Font/PixelOperator8.ttf" id="1_jipnp"]
+[ext_resource type="Texture2D" uid="uid://dgkhstvfyxnml" path="res://Assets/Minigame/SAHABAT TONY.png" id="3_jkdcf"]
+[ext_resource type="Texture2D" uid="uid://c2yjew4j1v1ir" path="res://Assets/Minigame/MASTER PEMILAH.png" id="5_ed88p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ed88p"]
+bg_color = Color(0.15, 0.08140001, 0.066, 0.9411765)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sgoph"]
+bg_color = Color(0.14901961, 0.08235294, 0.06666667, 0.9411765)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hjm18"]
+bg_color = Color(0.2, 0.10880001, 0.086, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5qv0a"]
+bg_color = Color(0.1, 0.1, 0.1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jkdcf"]
+bg_color = Color(0.2, 0.10880001, 0.086, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yp4pr"]
+bg_color = Color(0.2, 0.10880001, 0.086, 0.627451)
+
+[node name="Pencapaian" type="Control" unique_id=1705306363]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5qv0a")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1535126944]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3, 0.16280001, 0.132, 0.78431374)
+
+[node name="Judul" type="Label" parent="." unique_id=1508765111]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -149.0
+offset_top = 30.0
+offset_right = 149.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_hjm18")
+theme_override_font_sizes/font_size = 35
+text = "PENCAPAIAN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WadahPencapaian" type="HBoxContainer" parent="." unique_id=139944148]
+custom_minimum_size = Vector2(900, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -184.0
+offset_right = 450.0
+offset_bottom = 134.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="PanelTony" type="PanelContainer" parent="WadahPencapaian" unique_id=797925763]
+custom_minimum_size = Vector2(300, 250)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ed88p")
+
+[node name="VBoxTony" type="VBoxContainer" parent="WadahPencapaian/PanelTony" unique_id=1364822734]
+layout_mode = 2
+
+[node name="GambarTony" type="TextureRect" parent="WadahPencapaian/PanelTony/VBoxTony" unique_id=1289315165]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+texture = ExtResource("3_jkdcf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaTony" type="Label" parent="WadahPencapaian/PanelTony/VBoxTony" unique_id=404273599]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jipnp")
+theme_override_font_sizes/font_size = 25
+text = "SAHABAT TONY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KetTony" type="Label" parent="WadahPencapaian/PanelTony/VBoxTony" unique_id=1297810204]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jipnp")
+theme_override_font_sizes/font_size = 20
+text = "Menyelesaikan Minigame 3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelMaster" type="PanelContainer" parent="WadahPencapaian" unique_id=1375910137]
+custom_minimum_size = Vector2(300, 250)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sgoph")
+
+[node name="VBoxMaster" type="VBoxContainer" parent="WadahPencapaian/PanelMaster" unique_id=1226666381]
+layout_mode = 2
+
+[node name="GambarMaster" type="TextureRect" parent="WadahPencapaian/PanelMaster/VBoxMaster" unique_id=739896986]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+texture = ExtResource("5_ed88p")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NamaMaster" type="Label" parent="WadahPencapaian/PanelMaster/VBoxMaster" unique_id=1195540200]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jipnp")
+theme_override_font_sizes/font_size = 25
+text = "MASTER PEMILAH"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KetMaster" type="Label" parent="WadahPencapaian/PanelMaster/VBoxMaster" unique_id=335319334]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jipnp")
+theme_override_font_sizes/font_size = 20
+text = "Menyelesaikan Minigame 3 Dan 
+Dapatkan 20.000 Skor"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonKembali" type="Button" parent="." unique_id=184562301]
+z_index = 2
+custom_minimum_size = Vector2(100, 120)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -184.0
+offset_top = -119.0
+offset_right = 184.0
+offset_bottom = -39.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("1_jipnp")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_hjm18")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5qv0a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jkdcf")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_yp4pr")
+text = "KEMBALI"

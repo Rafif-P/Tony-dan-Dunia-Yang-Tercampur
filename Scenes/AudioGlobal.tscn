@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://btg2eh0ohv7dd"]
+
+[ext_resource type="Script" uid="uid://by6ib1i5n2buf" path="res://Scenes/audio_global.gd" id="1_8lyih"]
+[ext_resource type="AudioStream" uid="uid://by10vq72qb8n6" path="res://Assets/Sound/Wanderer's Tale.ogg" id="1_81gb7"]
+[ext_resource type="AudioStream" uid="uid://5qnsm7jb5foy" path="res://Assets/Sound/Gentle Breeze.ogg" id="2_xksgb"]
+[ext_resource type="AudioStream" uid="uid://ccax35xuspruj" path="res://Assets/Sound/Pineapple Under The Sea.ogg" id="3_li77b"]
+[ext_resource type="AudioStream" uid="uid://2eftxs0kr404" path="res://Assets/Sound/PlastikSFX.wav" id="4_hpr7a"]
+[ext_resource type="AudioStream" uid="uid://mwxx6itp0m03" path="res://Assets/Sound/WrongSFX.wav" id="5_64nyj"]
+[ext_resource type="AudioStream" uid="uid://d0uh2yu3papev" path="res://Assets/Sound/JumpSFX2.wav" id="5_kplfn"]
+[ext_resource type="AudioStream" uid="uid://bixmi84g2650u" path="res://Assets/Sound/CorrectSFX.wav" id="6_kplfn"]
+[ext_resource type="AudioStream" uid="uid://cyc81es2qbmcb" path="res://Assets/Sound/ClickSFX.wav" id="8_kplfn"]
+[ext_resource type="AudioStream" uid="uid://c5erxeqh8gwhu" path="res://Assets/Sound/Error.wav" id="8_vcybw"]
+[ext_resource type="AudioStream" uid="uid://bqax2wmo0q5l2" path="res://Assets/Sound/DropSFX2.wav" id="9_6vlgf"]
+
+[node name="AudioGlobal" type="Node" unique_id=1040905855]
+script = ExtResource("1_8lyih")
+
+[node name="BGM1" type="AudioStreamPlayer" parent="." unique_id=393953249]
+stream = ExtResource("1_81gb7")
+bus = &"BGM"
+
+[node name="BGM2" type="AudioStreamPlayer" parent="." unique_id=1849570752]
+stream = ExtResource("2_xksgb")
+bus = &"BGM"
+
+[node name="BGM3" type="AudioStreamPlayer" parent="." unique_id=180207124]
+stream = ExtResource("3_li77b")
+volume_db = -10.0
+bus = &"BGM"
+
+[node name="SfxSampah" type="AudioStreamPlayer" parent="." unique_id=1203502807]
+stream = ExtResource("4_hpr7a")
+volume_db = -25.0
+bus = &"Sfx"
+
+[node name="SfxSalah" type="AudioStreamPlayer" parent="." unique_id=1205203534]
+stream = ExtResource("5_64nyj")
+volume_db = -20.0
+bus = &"Sfx"
+
+[node name="SfxBenar" type="AudioStreamPlayer" parent="." unique_id=1555591642]
+stream = ExtResource("6_kplfn")
+volume_db = -30.0
+bus = &"Sfx"
+
+[node name="SfxError" type="AudioStreamPlayer" parent="." unique_id=704626932]
+stream = ExtResource("8_vcybw")
+volume_db = -20.0
+bus = &"Sfx"
+
+[node name="SfxLompat" type="AudioStreamPlayer" parent="." unique_id=1219520756]
+stream = ExtResource("5_kplfn")
+volume_db = -20.0
+bus = &"Sfx"
+
+[node name="SfxTurun" type="AudioStreamPlayer" parent="." unique_id=1858407581]
+stream = ExtResource("9_6vlgf")
+volume_db = -20.0
+bus = &"Sfx"
+
+[node name="SfxKlik" type="AudioStreamPlayer" parent="." unique_id=484725693]
+stream = ExtResource("8_kplfn")
+volume_db = -5.0
+bus = &"Sfx"

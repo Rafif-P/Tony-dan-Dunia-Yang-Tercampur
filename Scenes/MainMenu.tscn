@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://cewv1prj6ityl"]
+
+[ext_resource type="Script" uid="uid://06w88mrjkste" path="res://Scenes/main_menu.gd" id="1_df05h"]
+[ext_resource type="FontFile" uid="uid://b4avnyfx3gfqq" path="res://Assets/Font/PixelOperator8-Bold.ttf" id="2_8um5k"]
+[ext_resource type="FontFile" uid="uid://dujpoxmtro4rr" path="res://Assets/Font/PixelOperator8.ttf" id="3_xim88"]
+[ext_resource type="Texture2D" uid="uid://doh6c5cqungr6" path="res://Assets/Background/Layer 0 - Test ParalaxLayer.png" id="4_koqhg"]
+[ext_resource type="Texture2D" uid="uid://bm5ogqjmiqb4" path="res://Assets/Background/Layer 1 - Test ParalaxLayer .png" id="5_cmrfp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8um5k"]
+content_margin_top = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.3, 0.16280001, 0.132, 0.54901963)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_web8u"]
+bg_color = Color(0.3019608, 0.16470589, 0.13333334, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rtnl3"]
+bg_color = Color(0.3, 0.16280001, 0.132, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v4pkt"]
+bg_color = Color(0.3, 0.16280001, 0.132, 0.627451)
+
+[sub_resource type="LabelSettings" id="LabelSettings_df05h"]
+
+[node name="MainMenu" type="Control" unique_id=355289122]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_df05h")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1848291259]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -112.0
+offset_right = 160.0
+offset_bottom = 288.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8um5k")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1111506947]
+z_index = 9
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 10
+
+[node name="TombolMulai" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1214600172]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_8um5k")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_web8u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rtnl3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v4pkt")
+text = "MULAI"
+
+[node name="TombolPencapaian" type="Button" parent="PanelContainer/VBoxContainer" unique_id=455835373]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_8um5k")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_web8u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rtnl3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v4pkt")
+text = "PENCAPAIAN"
+
+[node name="VolumeMusik" type="Label" parent="PanelContainer/VBoxContainer" unique_id=401040034]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_8um5k")
+theme_override_font_sizes/font_size = 16
+text = "Volume Musik"
+label_settings = SubResource("LabelSettings_df05h")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SliderBGM" type="HSlider" parent="PanelContainer/VBoxContainer" unique_id=2032019401]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+value = 80.0
+
+[node name="VolumeSfx" type="Label" parent="PanelContainer/VBoxContainer" unique_id=1254487249]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_8um5k")
+text = "Volume Sfx"
+label_settings = SubResource("LabelSettings_df05h")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SliderSfx" type="HSlider" parent="PanelContainer/VBoxContainer" unique_id=451092295]
+layout_mode = 2
+value = 80.0
+
+[node name="TombolKeluar" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1002215063]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_8um5k")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_web8u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rtnl3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v4pkt")
+text = "KELUAR
+"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1900914440]
+z_index = 10
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -374.0
+offset_top = 50.0
+offset_right = 374.0
+offset_bottom = 220.0
+grow_horizontal = 2
+theme_override_constants/line_separation = 20
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("3_xim88")
+theme_override_fonts/bold_font = ExtResource("2_8um5k")
+theme_override_font_sizes/normal_font_size = 60
+theme_override_font_sizes/bold_font_size = 60
+bbcode_enabled = true
+text = "[center][color=00ab00]TONY[/color] [color=e6c300]DAN DUNIA[/color] [color=db0000]YANG TERCAMPUR[/color][/center]"
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=475965456]
+
+[node name="LayerLangit" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1889344847]
+motion_scale = Vector2(0, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground/LayerLangit" unique_id=1282382324]
+offset_right = 384.0
+offset_bottom = 216.0
+scale = Vector2(3, 3)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_koqhg")
+
+[node name="LayerAwan" type="ParallaxLayer" parent="ParallaxBackground" unique_id=275176798]
+motion_mirroring = Vector2(1146, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/LayerAwan" unique_id=666441742]
+scale = Vector2(3, 3)
+texture = ExtResource("5_cmrfp")
+centered = false
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/TombolMulai" to="." method="_on_tombol_mulai_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/TombolPencapaian" to="." method="_on_tombol_pencapaian_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/TombolKeluar" to="." method="_on_tombol_keluar_pressed"]

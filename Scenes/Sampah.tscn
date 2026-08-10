@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dapcxim7kcjdo"]
+
+[ext_resource type="Texture2D" uid="uid://b3vkm33aiu7q1" path="res://Assets/Platform/Sampah.png" id="1_42ghv"]
+[ext_resource type="Script" uid="uid://btpfcn6erkpfd" path="res://Scenes/sampah.gd" id="1_e6uhh"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_42ghv"]
+radius = 15.333333
+height = 35.333336
+
+[node name="sampah" type="Area2D" unique_id=694398983]
+scale = Vector2(4, 4)
+script = ExtResource("1_e6uhh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1082634448]
+texture = ExtResource("1_42ghv")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=727419665]
+position = Vector2(15.666667, 16.333332)
+shape = SubResource("CapsuleShape2D_42ghv")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

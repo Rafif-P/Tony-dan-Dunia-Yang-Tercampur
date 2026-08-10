@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c4e8xm6xfcj55"]
+
+[ext_resource type="FontFile" uid="uid://b4avnyfx3gfqq" path="res://Assets/Font/PixelOperator8-Bold.ttf" id="1_ojehl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8fo1c"]
+bg_color = Color(0.3019608, 0.16470589, 0.13333334, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ek8ke"]
+bg_color = Color(0.3019608, 0.16470589, 0.13333334, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eoghk"]
+bg_color = Color(0.3, 0.16280001, 0.132, 0.627451)
+
+[node name="GameOver" type="CanvasLayer" unique_id=727498578]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=353485383]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -154.5
+offset_top = -100.0
+offset_right = 154.5
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="ButtonUlang" type="Button" parent="VBoxContainer" unique_id=856861468]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_ojehl")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_8fo1c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ek8ke")
+theme_override_styles/hover = SubResource("StyleBoxFlat_eoghk")
+text = "ULANG"
+
+[node name="ButtonLevel" type="Button" parent="VBoxContainer" unique_id=1333835163]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_ojehl")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_8fo1c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ek8ke")
+theme_override_styles/hover = SubResource("StyleBoxFlat_eoghk")
+text = "MENU LEVEL"
+
+[node name="ButtonMenu" type="Button" parent="VBoxContainer" unique_id=1316133902]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_ojehl")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_8fo1c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ek8ke")
+theme_override_styles/hover = SubResource("StyleBoxFlat_eoghk")
+text = "MENU UTAMA"

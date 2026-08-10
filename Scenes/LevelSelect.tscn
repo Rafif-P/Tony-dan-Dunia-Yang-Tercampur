@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://gxntwryhpkof"]
+
+[ext_resource type="Script" uid="uid://bwp64nnhy4nuo" path="res://Scenes/level_select.gd" id="1_1cx81"]
+[ext_resource type="FontFile" uid="uid://b4avnyfx3gfqq" path="res://Assets/Font/PixelOperator8-Bold.ttf" id="1_fo23m"]
+[ext_resource type="FontFile" uid="uid://dujpoxmtro4rr" path="res://Assets/Font/PixelOperator8.ttf" id="2_1cx81"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1cx81"]
+bg_color = Color(0.1, 0.1, 0.1, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1qomi"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8sr8g"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.6666667)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_045ii"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w36p5"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b56eh"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.6666667)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qwtt3"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rhsa1"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pp72x"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.6666667)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7eg28"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.74509805)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v7iwv"]
+bg_color = Color(0.1, 0.1, 0.1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_anenh"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.6666667)
+
+[node name="LevelSelection" type="Control" unique_id=1050258452]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1cx81")
+
+[node name="Label" type="Label" parent="." unique_id=1322745964]
+z_index = 2
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 150.0
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("1_fo23m")
+theme_override_font_sizes/font_size = 100
+text = "PILIH LEVEL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2068019213]
+layout_mode = 0
+offset_top = 160.0
+offset_right = 1152.0
+offset_bottom = 460.0
+
+[node name="GridContainer" type="GridContainer" parent="CenterContainer" unique_id=668844054]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+theme_override_constants/h_separation = 40
+theme_override_constants/v_separation = 20
+columns = 3
+
+[node name="ButtonLevel1" type="Button" parent="CenterContainer/GridContainer" unique_id=286494551]
+z_index = 2
+custom_minimum_size = Vector2(150, 120)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1cx81")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_1cx81")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1qomi")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8sr8g")
+text = "1"
+
+[node name="ButtonLevel2" type="Button" parent="CenterContainer/GridContainer" unique_id=110625697]
+z_index = 2
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1cx81")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_045ii")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_w36p5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_b56eh")
+text = "2"
+
+[node name="ButtonLevel3" type="Button" parent="CenterContainer/GridContainer" unique_id=1798576607]
+z_index = 2
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1cx81")
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = SubResource("StyleBoxFlat_qwtt3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rhsa1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pp72x")
+text = "3"
+
+[node name="ButtonKembali" type="Button" parent="." unique_id=1160159787]
+z_index = 2
+custom_minimum_size = Vector2(100, 80)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -188.0
+offset_right = 200.0
+offset_bottom = -68.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/h_separation = 4
+theme_override_fonts/font = ExtResource("2_1cx81")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_7eg28")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_v7iwv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_anenh")
+text = "KEMBALI"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1551354653]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.25882354, 0.21568628, 0.38431373, 1)
