@@ -1,5 +1,7 @@
 extends Control
 
+@onready var btn_lv_1 = $CenterContainer/GridContainer/ButtonLevel1
+
 # -----------------------------------
 # FUNGSI TOMBOL/BUTTON
 # -----------------------------------
@@ -8,14 +10,14 @@ func _ready():
 	get_tree().paused = false
 	_cek_status_level()
 	# Sambung Tombol ke Level
-	$CenterContainer/GridContainer/ButtonLevel1.pressed.connect(ke_level_1)
+	
 	$CenterContainer/GridContainer/ButtonLevel2.pressed.connect(ke_level_2)
 	$CenterContainer/GridContainer/ButtonLevel3.pressed.connect(ke_level_3)
-
+	AudioGlobal.play_musik("BGM1")
 	# Tombol kembali ke menu utama
 	$ButtonKembali.pressed.connect(ke_main_menu)
-
-	AudioGlobal.play_musik("BGM1")
+	
+	btn_lv_1.pressed.connect(ke_level_1)
 
 # -----------------------------------
 # FUNGSI KUNCI LEVEL
@@ -50,13 +52,12 @@ func ke_level_1():
 	TransitionLayer.change_scene("res://Level/Level1.tscn")
 
 func ke_level_2():
-	# Tolak jika belum mencapai persyaratan level
 	if Global.max_level_unlocked >= 2:
 		AudioGlobal.get_node("SfxKlik").play()
 		TransitionLayer.change_scene("res://Level/Level2.tscn")
 	else:
 		AudioGlobal.get_node("SfxError").play()
-		print("Level 2 belum terbuka!")
+		
 
 func ke_level_3():
 	if Global.max_level_unlocked >= 3:
